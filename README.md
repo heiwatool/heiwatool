@@ -1,16 +1,16 @@
-## Hi there 👋
+# English Market Memo
 
-<!--
-**heiwatool/heiwatool** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Short English expressions for studying business English through market themes.
 
-Here are some ideas to get you started:
+Each post contains:
+- a short English sentence
+- a source link
+- Japanese translation
+- vocabulary memo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Generated with assistance from [ChatGPT](https://platform.openai.com/docs/api-reference).
+
+News sources belong to their respective publishers.
+
+Follow:
+https://x.com/heiwatool
